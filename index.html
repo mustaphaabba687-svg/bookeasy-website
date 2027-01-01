@@ -1,0 +1,253 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="BookEasy makes it easier to discover businesses, book appointments and arrange rides across Nigeria.">
+  <title>BookEasy | Your Time. Your Booking. Your Convenience.</title>
+
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: Arial, sans-serif;
+      color: #172554;
+      background: #ffffff;
+      line-height: 1.6;
+    }
+
+    header {
+      padding: 20px 8%;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      border-bottom: 1px solid #e5e7eb;
+    }
+
+    .logo {
+      font-size: 28px;
+      font-weight: bold;
+      color: #155eef;
+    }
+
+    nav a {
+      margin-left: 22px;
+      text-decoration: none;
+      color: #334155;
+      font-weight: 600;
+    }
+
+    .hero {
+      padding: 95px 8%;
+      text-align: center;
+      background: linear-gradient(135deg, #eff6ff, #fff7ed);
+    }
+
+    .hero h1 {
+      font-size: clamp(36px, 6vw, 58px);
+      line-height: 1.15;
+      max-width: 850px;
+      margin: auto;
+    }
+
+    .hero h1 span {
+      color: #155eef;
+    }
+
+    .hero p {
+      max-width: 680px;
+      margin: 22px auto;
+      color: #475569;
+      font-size: 18px;
+    }
+
+    .button {
+      display: inline-block;
+      margin-top: 15px;
+      padding: 14px 28px;
+      background: #155eef;
+      color: white;
+      text-decoration: none;
+      border-radius: 8px;
+      font-weight: bold;
+    }
+
+    section {
+      padding: 75px 8%;
+      text-align: center;
+    }
+
+    section h2 {
+      font-size: 34px;
+      margin-bottom: 15px;
+    }
+
+    .intro {
+      color: #64748b;
+      max-width: 700px;
+      margin: 0 auto 35px;
+    }
+
+    .features {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 22px;
+      margin-top: 35px;
+    }
+
+    .feature {
+      padding: 28px;
+      background: #f8fafc;
+      border: 1px solid #e2e8f0;
+      border-radius: 12px;
+      text-align: left;
+    }
+
+    .feature h3 {
+      color: #155eef;
+      margin-bottom: 10px;
+    }
+
+    .feature p {
+      color: #64748b;
+    }
+
+    .about {
+      background: #f8fafc;
+    }
+
+    .status {
+      display: inline-block;
+      margin-top: 18px;
+      padding: 9px 16px;
+      border-radius: 30px;
+      background: #dbeafe;
+      color: #1e40af;
+      font-weight: bold;
+    }
+
+    footer {
+      padding: 30px 8%;
+      text-align: center;
+      background: #172554;
+      color: white;
+    }
+
+    footer p {
+      margin: 5px 0;
+    }
+
+    @media (max-width: 600px) {
+      header {
+        flex-direction: column;
+        gap: 12px;
+      }
+
+      nav a {
+        margin: 0 8px;
+        font-size: 14px;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+  <header>
+    <div class="logo">BookEasy</div>
+
+    <nav>
+      <a href="#home">Home</a>
+      <a href="#services">Services</a>
+      <a href="#about">About</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <h1>Your Time. Your Booking. <span>Your Convenience.</span></h1>
+
+      <p>
+        BookEasy is being developed to make discovering businesses,
+        booking appointments and arranging rides easier and more
+        convenient across Nigeria.
+      </p>
+
+      <span class="status">Official website · Under development</span>
+    </section>
+
+    <section id="services">
+      <h2>What BookEasy Is Building</h2>
+
+      <p class="intro">
+        One platform designed to connect customers with businesses
+        and services while helping providers manage their operations.
+      </p>
+
+      <div class="features">
+
+        <div class="feature">
+          <h3>Appointment Booking</h3>
+          <p>
+            Discover service providers and request appointments
+            at convenient dates and times.
+          </p>
+        </div>
+
+        <div class="feature">
+          <h3>Business Management</h3>
+          <p>
+            Give businesses tools to manage their profiles,
+            services, appointments and customers.
+          </p>
+        </div>
+
+        <div class="feature">
+          <h3>Ride Booking</h3>
+          <p>
+            Make it easier for customers to arrange rides
+            through the BookEasy platform.
+          </p>
+        </div>
+
+        <div class="feature">
+          <h3>Multiple Services</h3>
+          <p>
+            Our planned service categories include salons,
+            barbershops, hospitals, hotels, dental clinics,
+            consultants and repair services.
+          </p>
+        </div>
+
+      </div>
+    </section>
+
+    <section class="about" id="about">
+      <h2>About BookEasy</h2>
+
+      <p class="intro">
+        BookEasy is an appointment booking and business management
+        platform being developed in Nigeria. Our goal is to make
+        everyday bookings simpler for customers and business owners.
+      </p>
+
+      <p>
+        We are working towards a convenient digital experience
+        that brings customers and service providers together.
+      </p>
+    </section>
+  </main>
+
+  <footer>
+    <p><strong>BookEasy</strong></p>
+    <p>Your Time. Your Booking. Your Convenience.</p>
+    <p>&copy; 2027 BookEasy. All rights reserved.</p>
+  </footer>
+
+</body>
+</html>
